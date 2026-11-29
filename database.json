@@ -1,8 +1,40 @@
 {
   "project": "مشروع تصريف مياه الأمطار - شركة اليمامة",
-  "updated_at": "2026-11-10T06:51:24.099Z",
-  "supervisors": [],
+  "updated_at": "2026-11-29T16:18:59.465Z",
+  "supervisors": [
+    "أحمد رمضان"
+  ],
   "photos": [
+    {
+      "id": "gis_1795969138117_kmv7g",
+      "media_type": "photo",
+      "duration_sec": 0,
+      "duration_formatted": "",
+      "file_size_mb": "",
+      "file_size_bytes": 0,
+      "folder_date": "2026-11-29",
+      "upload_timestamp": "2026-11-29T16:18:58.118Z",
+      "capture_date": "2026-11-29T16:18:20.000Z",
+      "supervisor": "أحمد رمضان",
+      "category": "rain_event",
+      "category_label": "حالة مطرية / تجمع مياه",
+      "location_ref": "",
+      "notes": "",
+      "latitude": 21.7923743,
+      "longitude": 39.2001925,
+      "altitude": 32.9,
+      "utm_zone": "37Q",
+      "utm_easting": 520694,
+      "utm_northing": 2409859,
+      "gps_source": "موقع تقريبي عبر الشبكة/الواي فاي (±77.6م)",
+      "camera_model": "realme C55",
+      "original_name": "17959690933298060853064507574306.jpg",
+      "file_name": "2026-11-29_أحمد_رمضان_mx21ne9g_vfot.jpg",
+      "repo_path": "uploads/2026-11-29/2026-11-29_أحمد_رمضان_mx21ne9g_vfot.jpg",
+      "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-11-29/2026-11-29_أحمد_رمضان_mx21ne9g_vfot.jpg",
+      "storage_provider": "github",
+      "stamped": false
+    },
     {
       "id": "gis_1794127719766_jlkq9",
       "folder_date": "2026-11-08",
@@ -50,8 +82,8 @@
     "autoBackupEnabled": true,
     "frequency": "daily",
     "syncDriveOnBackup": true,
-    "lastBackupAt": "2026-11-10T06:11:08.066Z",
-    "lastBackupFolderDate": "2026-11-10",
-    "lastBackupCount": 2
+    "lastBackupAt": "2026-11-29T16:18:50.783Z",
+    "lastBackupFolderDate": "2026-11-29",
+    "lastBackupCount": 1
   }
 }
