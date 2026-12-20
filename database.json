@@ -1,6 +1,6 @@
 {
   "project": "مشروع تصريف مياه الأمطار - شركة اليمامة",
-  "updated_at": "2026-12-20T17:12:44.933Z",
+  "updated_at": "2026-12-20T17:13:04.619Z",
   "supervisors": [
     "أحمد رمضان",
     "رمضان"
@@ -33,7 +33,10 @@
       "file_name": "2026-12-20_رمضان_mxw3tfni_cx1b.jpg",
       "repo_path": "uploads/2026-12-20/2026-12-20_رمضان_mxw3tfni_cx1b.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-20/2026-12-20_رمضان_mxw3tfni_cx1b.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1xErbA1OlvtzSbrdCWbQ1VhKK90FUZt3d",
+      "gdrive_view_url": "https://drive.google.com/file/d/1xErbA1OlvtzSbrdCWbQ1VhKK90FUZt3d/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1RyAhp47HRbCx44wnEbB1JBNQW1s0vwgw",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -63,7 +66,10 @@
       "file_name": "2026-12-20_رمضان_mxw3tjnl_nias.jpg",
       "repo_path": "uploads/2026-12-20/2026-12-20_رمضان_mxw3tjnl_nias.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-20/2026-12-20_رمضان_mxw3tjnl_nias.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1CINH1bC3LvarfL5Gf6B8d_fxvOOmiOmT",
+      "gdrive_view_url": "https://drive.google.com/file/d/1CINH1bC3LvarfL5Gf6B8d_fxvOOmiOmT/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1RyAhp47HRbCx44wnEbB1JBNQW1s0vwgw",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
