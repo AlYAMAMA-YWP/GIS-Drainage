@@ -1,6 +1,6 @@
 {
   "project": "مشروع تصريف مياه الأمطار - شركة اليمامة",
-  "updated_at": "2026-12-27T18:19:24.018Z",
+  "updated_at": "2026-12-27T18:20:19.587Z",
   "supervisors": [
     "أحمد رمضان",
     "رمضان",
@@ -34,7 +34,10 @@
       "file_name": "2026-12-27_أحمد_my669uxr_u9r1.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my669uxr_u9r1.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my669uxr_u9r1.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1IDK89BcHXYbJMvGlSLqck2ZlkAd_JqfV",
+      "gdrive_view_url": "https://drive.google.com/file/d/1IDK89BcHXYbJMvGlSLqck2ZlkAd_JqfV/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -64,7 +67,10 @@
       "file_name": "2026-12-27_أحمد_my669yea_jky5.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my669yea_jky5.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my669yea_jky5.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1odeHcP1P7pkNGb1jX3CjaxQJXhS2ubFN",
+      "gdrive_view_url": "https://drive.google.com/file/d/1odeHcP1P7pkNGb1jX3CjaxQJXhS2ubFN/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -94,7 +100,10 @@
       "file_name": "2026-12-27_أحمد_my669zws_3p0u.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my669zws_3p0u.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my669zws_3p0u.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1mGRVoc3dK8p8Unb1-sk4pJrClMHvcnRV",
+      "gdrive_view_url": "https://drive.google.com/file/d/1mGRVoc3dK8p8Unb1-sk4pJrClMHvcnRV/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -124,7 +133,10 @@
       "file_name": "2026-12-27_أحمد_my66a1y4_nasr.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my66a1y4_nasr.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my66a1y4_nasr.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "16UC6ScQ2yZwzwpRO1_AH-gEGq7nQkem-",
+      "gdrive_view_url": "https://drive.google.com/file/d/16UC6ScQ2yZwzwpRO1_AH-gEGq7nQkem-/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -154,7 +166,10 @@
       "file_name": "2026-12-27_أحمد_my66a3o1_s396.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my66a3o1_s396.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my66a3o1_s396.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1cL-G65fF6qjsjr0AQNxKsa8WC3_bCvxK",
+      "gdrive_view_url": "https://drive.google.com/file/d/1cL-G65fF6qjsjr0AQNxKsa8WC3_bCvxK/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -184,7 +199,10 @@
       "file_name": "2026-12-27_أحمد_my66a55v_an48.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my66a55v_an48.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my66a55v_an48.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1EoYdobeJj6xNLCloxec81pOvcIo0FatQ",
+      "gdrive_view_url": "https://drive.google.com/file/d/1EoYdobeJj6xNLCloxec81pOvcIo0FatQ/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -214,7 +232,10 @@
       "file_name": "2026-12-27_أحمد_my66a6k0_y8sm.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my66a6k0_y8sm.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my66a6k0_y8sm.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1m9nGxuuPNTz55upRSIGC1cJav9ZgvMvh",
+      "gdrive_view_url": "https://drive.google.com/file/d/1m9nGxuuPNTz55upRSIGC1cJav9ZgvMvh/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -244,7 +265,10 @@
       "file_name": "2026-12-27_أحمد_my66a89t_t4mz.jpg",
       "repo_path": "uploads/2026-12-27/2026-12-27_أحمد_my66a89t_t4mz.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-27/2026-12-27_أحمد_my66a89t_t4mz.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1bQ08eEid0BjNyryJdIhU_A_ZXDk76oLj",
+      "gdrive_view_url": "https://drive.google.com/file/d/1bQ08eEid0BjNyryJdIhU_A_ZXDk76oLj/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1zE1aqurHU53uAyMGFlsC-fGf_cEmDBJY",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
