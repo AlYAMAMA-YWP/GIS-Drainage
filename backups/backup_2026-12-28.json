@@ -1,10 +1,10 @@
 {
   "backup_version": "2.0",
-  "backup_created_at": "2026-12-28T09:08:06.664Z",
+  "backup_created_at": "2026-12-28T09:37:26.835Z",
   "backup_label": "نسخة احتياطية تلقائية (2026-12-28)",
   "backup_folder_date": "2026-12-28",
-  "active_photos_count": 21,
-  "total_records_count": 21,
+  "active_photos_count": 22,
+  "total_records_count": 22,
   "project": "مشروع تصريف مياه الأمطار - شركة اليمامة",
   "supervisors": [
     "أحمد رمضان",
@@ -21,6 +21,36 @@
     "rootFolderUrl": "https://drive.google.com/drive/folders/1h-VWN18PFHapR3zL9UbDPFXd3ij7zuYu"
   },
   "photos": [
+    {
+      "id": "gis_1798450641904_7vjof",
+      "media_type": "photo",
+      "duration_sec": 0,
+      "duration_formatted": "",
+      "file_size_mb": "",
+      "file_size_bytes": 0,
+      "folder_date": "2026-12-28",
+      "upload_timestamp": "2026-12-28T09:37:21.904Z",
+      "capture_date": "2026-12-28T09:37:02.000Z",
+      "supervisor": "أحمد",
+      "category": "rain_event",
+      "category_label": "حالة مطرية / تجمع مياه",
+      "location_ref": "",
+      "notes": "",
+      "latitude": 21.8128641,
+      "longitude": 39.0461138,
+      "altitude": 12.5,
+      "utm_zone": "37Q",
+      "utm_easting": 504766,
+      "utm_northing": 2412115,
+      "gps_source": "GPS أقمار صناعية دقيق (±11.7م)",
+      "camera_model": "Xiaomi 23129RN51X",
+      "original_name": "17984506181322361339149450476877.jpg",
+      "file_name": "2026-12-28_أحمد_my732ohk_283y.jpg",
+      "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_my732ohk_283y.jpg",
+      "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_my732ohk_283y.jpg",
+      "storage_provider": "github",
+      "stamped": false
+    },
     {
       "id": "gis_1798448877091_itzwp",
       "media_type": "photo",
@@ -48,7 +78,10 @@
       "file_name": "2026-12-28_أحمد_رمضان_my720ws3_dhbe.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ws3_dhbe.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ws3_dhbe.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1zVbauzbuuhkniRgrJUTuVFgYyvm7blUs",
+      "gdrive_view_url": "https://drive.google.com/file/d/1zVbauzbuuhkniRgrJUTuVFgYyvm7blUs/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -78,7 +111,10 @@
       "file_name": "2026-12-28_أحمد_رمضان_my720ysj_fd8w.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ysj_fd8w.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ysj_fd8w.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1SH8MpvDrTzyeH4-5YcmcmgMCCIrls9nB",
+      "gdrive_view_url": "https://drive.google.com/file/d/1SH8MpvDrTzyeH4-5YcmcmgMCCIrls9nB/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -108,9 +144,9 @@
       "file_name": "2026-12-28_أحمد_my71w2rg_h61k.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_my71w2rg_h61k.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_my71w2rg_h61k.jpg",
-      "gdrive_file_id": "",
-      "gdrive_view_url": "https://drive.google.com/drive/folders/1h-VWN18PFHapR3zL9UbDPFXd3ij7zuYu",
-      "gdrive_folder_url": "https://drive.google.com/drive/folders/1h-VWN18PFHapR3zL9UbDPFXd3ij7zuYu",
+      "gdrive_file_id": "1YDM22LKwTqLMyYozhIzRDDRfl92djj-F",
+      "gdrive_view_url": "https://drive.google.com/file/d/1YDM22LKwTqLMyYozhIzRDDRfl92djj-F/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg",
       "storage_provider": "github+gdrive",
       "stamped": false
     },
