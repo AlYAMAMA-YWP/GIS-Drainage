@@ -1,6 +1,6 @@
 {
   "project": "مشروع تصريف مياه الأمطار - شركة اليمامة",
-  "updated_at": "2026-12-28T09:08:05.104Z",
+  "updated_at": "2026-12-28T09:08:43.691Z",
   "supervisors": [
     "أحمد رمضان",
     "رمضان",
@@ -34,7 +34,10 @@
       "file_name": "2026-12-28_أحمد_رمضان_my720ws3_dhbe.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ws3_dhbe.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ws3_dhbe.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1zVbauzbuuhkniRgrJUTuVFgYyvm7blUs",
+      "gdrive_view_url": "https://drive.google.com/file/d/1zVbauzbuuhkniRgrJUTuVFgYyvm7blUs/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -64,7 +67,10 @@
       "file_name": "2026-12-28_أحمد_رمضان_my720ysj_fd8w.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ysj_fd8w.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_رمضان_my720ysj_fd8w.jpg",
-      "storage_provider": "github",
+      "gdrive_file_id": "1SH8MpvDrTzyeH4-5YcmcmgMCCIrls9nB",
+      "gdrive_view_url": "https://drive.google.com/file/d/1SH8MpvDrTzyeH4-5YcmcmgMCCIrls9nB/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg",
+      "storage_provider": "github+gdrive",
       "stamped": false
     },
     {
@@ -94,9 +100,9 @@
       "file_name": "2026-12-28_أحمد_my71w2rg_h61k.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_my71w2rg_h61k.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_my71w2rg_h61k.jpg",
-      "gdrive_file_id": "",
-      "gdrive_view_url": "https://drive.google.com/drive/folders/1h-VWN18PFHapR3zL9UbDPFXd3ij7zuYu",
-      "gdrive_folder_url": "https://drive.google.com/drive/folders/1h-VWN18PFHapR3zL9UbDPFXd3ij7zuYu",
+      "gdrive_file_id": "1YDM22LKwTqLMyYozhIzRDDRfl92djj-F",
+      "gdrive_view_url": "https://drive.google.com/file/d/1YDM22LKwTqLMyYozhIzRDDRfl92djj-F/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg",
       "storage_provider": "github+gdrive",
       "stamped": false
     },
