@@ -1,6 +1,6 @@
 {
   "backup_version": "2.0",
-  "backup_created_at": "2026-12-29T07:11:59.081Z",
+  "backup_created_at": "2026-12-29T07:33:03.954Z",
   "backup_label": "نسخة احتياطية تلقائية (2026-12-29)",
   "backup_folder_date": "2026-12-29",
   "active_photos_count": 22,
@@ -48,8 +48,11 @@
       "file_name": "2026-12-28_أحمد_my732ohk_283y.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_my732ohk_283y.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_my732ohk_283y.jpg",
-      "storage_provider": "github",
-      "stamped": false
+      "storage_provider": "github+gdrive",
+      "stamped": false,
+      "gdrive_file_id": "1QA566QwHAJEJtQfll3_uNUcIwwzndB9I",
+      "gdrive_view_url": "https://drive.google.com/file/d/1QA566QwHAJEJtQfll3_uNUcIwwzndB9I/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg"
     },
     {
       "id": "gis_1798448877091_itzwp",
