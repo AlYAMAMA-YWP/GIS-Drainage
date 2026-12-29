@@ -1,12 +1,42 @@
 {
   "project": "مشروع تصريف مياه الأمطار - شركة اليمامة",
-  "updated_at": "2026-12-29T07:12:09.566Z",
+  "updated_at": "2026-12-29T08:12:06.544Z",
   "supervisors": [
     "أحمد رمضان",
     "رمضان",
     "أحمد"
   ],
   "photos": [
+    {
+      "id": "gis_1798531925363_po2ds",
+      "media_type": "photo",
+      "duration_sec": 0,
+      "duration_formatted": "",
+      "file_size_mb": "",
+      "file_size_bytes": 0,
+      "folder_date": "2026-12-29",
+      "upload_timestamp": "2026-12-29T08:12:05.363Z",
+      "capture_date": "2026-12-27T18:01:59.000Z",
+      "supervisor": "أحمد",
+      "category": "rain_event",
+      "category_label": "حالة مطرية / تجمع مياه",
+      "location_ref": "",
+      "notes": "",
+      "latitude": 21.8103306,
+      "longitude": 39.0678228,
+      "altitude": null,
+      "utm_zone": "37Q",
+      "utm_easting": 507010,
+      "utm_northing": 2411835,
+      "gps_source": "قراءة مباشرة من ختم الصورة (PhotoStamp/Timemark OCR)",
+      "camera_model": "Xiaomi 23129RN51X",
+      "original_name": "1000146629.jpg",
+      "file_name": "2026-12-29_أحمد_my8fgvgy_5vh2.jpg",
+      "repo_path": "uploads/2026-12-29/2026-12-29_أحمد_my8fgvgy_5vh2.jpg",
+      "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-29/2026-12-29_أحمد_my8fgvgy_5vh2.jpg",
+      "storage_provider": "github",
+      "stamped": false
+    },
     {
       "id": "gis_1798450641904_7vjof",
       "media_type": "photo",
