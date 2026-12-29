@@ -1,6 +1,6 @@
 {
   "project": "مشروع تصريف مياه الأمطار - شركة اليمامة",
-  "updated_at": "2026-12-28T09:37:23.210Z",
+  "updated_at": "2026-12-29T07:12:09.566Z",
   "supervisors": [
     "أحمد رمضان",
     "رمضان",
@@ -34,8 +34,11 @@
       "file_name": "2026-12-28_أحمد_my732ohk_283y.jpg",
       "repo_path": "uploads/2026-12-28/2026-12-28_أحمد_my732ohk_283y.jpg",
       "remote_url": "https://raw.githubusercontent.com/AlYAMAMA-YWP/GIS-Drainage/main/uploads/2026-12-28/2026-12-28_أحمد_my732ohk_283y.jpg",
-      "storage_provider": "github",
-      "stamped": false
+      "storage_provider": "github+gdrive",
+      "stamped": false,
+      "gdrive_file_id": "1QA566QwHAJEJtQfll3_uNUcIwwzndB9I",
+      "gdrive_view_url": "https://drive.google.com/file/d/1QA566QwHAJEJtQfll3_uNUcIwwzndB9I/view",
+      "gdrive_folder_url": "https://drive.google.com/drive/folders/1MmkVaeszlmvJxvO4fAPVHBUy-ChUqhEg"
     },
     {
       "id": "gis_1798448877091_itzwp",
